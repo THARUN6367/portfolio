@@ -1,385 +1,264 @@
-<html lang="en" dir="ltr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> My Portfolio</title>
-    <link rel="shortcut icon" href="./assets/images/user/Me.jpg">
-    <link rel="stylesheet" href="./assets/css/hero.css">
-    <link rel="stylesheet" href="./assets/css/portfolio.css">
-    <link rel="stylesheet" href="./assets/css/w3.css">
-    <link rel="stylesheet" href="./assets/css/scrollBtn.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.4.1/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="./assets/css/cloud_stars.css">
-    <link rel="stylesheet" href="./assets/css/shootingstar.css">
-
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Parisienne&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&display=swap" rel="stylesheet">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/particlesjs/2.2.3/particles.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tharun Balakrishnan — Websites, QR Ordering & AI Automation</title>
+<meta name="description" content="Tharun Balakrishnan builds websites, QR ordering systems, billing dashboards and AI automation for cafes and small businesses. Co-founder of Cup Culture, Coimbatore.">
+<link rel="icon" href="./assets/images/user/Me.jpg">
+<style>
+:root{--bg:#0b0f14;--card:#121922;--card2:#161f2b;--text:#eef3f8;--muted:#a7b4c2;--line:#223041;--accent:#f59e0b;--accent2:#38bdf8;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1120px,92%);margin:0 auto}
+header{position:sticky;top:0;z-index:50;background:rgba(11,15,20,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.logo{font-weight:800;letter-spacing:.2px}.logo span{color:var(--accent)}
+.links{display:flex;gap:22px;color:var(--muted);font-size:15px}
+.links a:hover{color:var(--text)}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .2s ease,opacity .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#1a1205}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
+.eyebrow{color:var(--accent2);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;letter-spacing:-.02em}
+h1 .hl{color:var(--accent)}
+.sub{color:var(--muted);font-size:18px;margin:20px 0 28px;max-width:560px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.stat b{font-size:24px;display:block}.stat span{color:var(--muted);font-size:14px}
+.photo{border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+section{padding:56px 0}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.01em;margin-bottom:10px}
+.lead{color:var(--muted);max-width:680px;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:transform .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-4px);border-color:#31465e}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--card2);display:grid;place-items:center;font-size:21px;margin-bottom:16px}
+.featured{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:24px}
+.featured .body{padding:36px}
+.featured ul{color:var(--muted);margin:16px 0 24px 18px}
+.featured .visual{background:linear-gradient(140deg,#1c2a3a,#0f1722);display:grid;place-items:center;padding:36px;text-align:center}
+.featured .visual .big{font-size:30px;font-weight:800}
+.featured .visual p{color:var(--muted)}
+.tag{display:inline-block;background:rgba(245,158,11,.14);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:14px}
+.project{overflow:hidden;padding:0}
+.project img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.project .body{padding:20px}
+.project a.more{color:var(--accent2);font-weight:700;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px;font-size:14px;color:var(--muted)}
+.price{font-size:30px;font-weight:800;margin:10px 0}
+.price small{font-size:14px;color:var(--muted);font-weight:500}
+.card ul{color:var(--muted);font-size:15px;margin-left:18px}
+.pop{border-color:var(--accent)}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:44px;text-align:center}
+.contact p{color:var(--muted);margin:12px auto 26px;max-width:520px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a:hover{color:var(--text)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:0 50%;transform:scaleX(0);z-index:60}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes glow{0%,100%{opacity:.5;transform:translate(0,0) scale(1)}50%{opacity:.85;transform:translate(30px,-20px) scale(1.15)}}
+@keyframes shine{from{transform:translateX(-120%) skewX(-18deg)}to{transform:translateX(240%) skewX(-18deg)}}
+@keyframes pulse-ring{0%{box-shadow:0 0 0 0 rgba(245,158,11,.45)}70%{box-shadow:0 0 0 14px rgba(245,158,11,0)}100%{box-shadow:0 0 0 0 rgba(245,158,11,0)}}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;top:-40px;right:6%;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.22),transparent 65%);animation:glow 7s ease-in-out infinite;pointer-events:none}
+.hero>*{animation:rise .8s ease both}
+.hero .photo{animation:rise .8s .15s ease both,floaty 6s 1s ease-in-out infinite}
+.eyebrow{animation:rise .8s ease both}
+h1 .hl{background:linear-gradient(90deg,var(--accent),#fbbf24,var(--accent));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:grad 4s linear infinite}
+@keyframes grad{to{background-position:200% 0}}
+.btn{position:relative;overflow:hidden}
+.btn-primary{animation:pulse-ring 2.6s ease-out infinite}
+.btn-primary::after{content:"";position:absolute;top:0;bottom:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:translateX(-120%) skewX(-18deg)}
+.btn-primary:hover::after{animation:shine .7s ease}
+.links a{position:relative;padding-bottom:3px}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s ease}
+.links a:hover::after{transform:scaleX(1)}
+.card .icon{transition:transform .3s ease}
+.card:hover .icon{transform:translateY(-3px) scale(1.08) rotate(-4deg)}
+.project img{transition:transform .5s ease}
+.project:hover img{transform:scale(1.05)}
+.chip{transition:transform .2s ease,border-color .2s ease,color .2s ease}
+.chip:hover{transform:translateY(-3px);border-color:var(--accent);color:var(--text)}
+.reveal .card{transition:transform .25s ease,border-color .25s ease}
+.featured .visual .big{animation:floaty 5s ease-in-out infinite}
+body{background:radial-gradient(900px 500px at 85% -5%,rgba(245,158,11,.13),transparent 60%),radial-gradient(800px 500px at -10% 30%,rgba(56,189,248,.10),transparent 60%),var(--bg)}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,0) 55%),var(--card)}
+h2{display:flex;align-items:center;gap:16px}
+h2::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;margin-top:8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:44px;width:max-content;animation:scrollx 26s linear infinite;color:var(--muted);font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.marquee-track span b{color:var(--accent);font-weight:700}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+.mock{width:min(340px,100%);background:#0d141d;border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:left;box-shadow:0 30px 60px rgba(0,0,0,.45);animation:floaty 6s ease-in-out infinite}
+.mock-bar{display:flex;gap:6px;padding:11px 14px;border-bottom:1px solid var(--line);align-items:center}
+.mock-bar i{width:10px;height:10px;border-radius:50%;background:#2b3b4f;display:block}
+.mock-bar em{font-style:normal;color:var(--muted);font-size:12px;margin-left:8px;background:#131d29;padding:3px 12px;border-radius:999px}
+.mock-body{padding:20px}
+.mock-body .t{font-weight:800;font-size:19px}
+.mock-body .s{color:var(--muted);font-size:13px;margin:4px 0 16px}
+.mock-row{display:flex;justify-content:space-between;align-items:center;background:#131d29;border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:10px;font-size:14px}
+.mock-row b{color:var(--accent)}
+.mock-btn{background:var(--accent);color:#1a1205;text-align:center;font-weight:800;border-radius:999px;padding:11px;margin-top:14px;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;counter-reset:step}
+.step{position:relative;padding-top:8px}
+.step::before{counter-increment:step;content:"0" counter(step);font-size:44px;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--accent);display:block;line-height:1;margin-bottom:12px}
+.step h3{margin-bottom:6px}.step p{color:var(--muted);font-size:15px}
+.photo{box-shadow:0 34px 70px rgba(0,0,0,.5);outline:1px solid rgba(245,158,11,.35);outline-offset:6px}
+.stat b{background:linear-gradient(90deg,var(--text),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:820px){.photo{outline-offset:3px}}
+@media(max-width:820px){.hero,.featured{grid-template-columns:1fr}.links{display:none}.hero{padding-top:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.card{transition:none}*{animation:none!important}}
+</style>
 </head>
-
 <body>
-    <canvas class="background" style="position: fixed !important; z-index: 1; pointer-events: none;"></canvas>
-    <!-- Move to up bottom -->
-    <div class="scroll-button" style="display: none;">
-        <a onclick="navTo('home')"><i class="fa fa-arrow-up contact-title"></i></a>
-    </div>
-    <!-- navigation menu -->
-    <nav style="width: 100%; position: fixed; z-index: 300;">
-        <div class="navbar">            
-            <div class="logo"><a href="#about">Tharun B</a></div>
-            <ul class="menu" style='margin-bottom: 0px;'>
-                <li class= "li"><a onclick="navTo('home')">Home</a></li>
-                <li class= "li"><a onclick="navTo('about')">About</a></li>
-                <li class= "li"><a onclick="navTo('skills')">Skills</a></li>
-                <li class= "li"><a onclick="navTo('services')">Services</a></li>
-                <li class= "li"><a onclick="navTo('myworks')">Portfolio</a></li>
-                <li class= "li"><a onclick="navTo('contact')">Contact</a></li>
-                <div class="cancel-btn">
-                    <i class="fa fa-times"></i>
-                </div>
-            </ul>
-        </div>
-        <div class="menu-btn">
-            <i class="fa fa-bars" style="margin-top: 8px;"></i>
-        </div>
-    </nav>
-    <!-- Hero Section -->
-    
-    <section class="home" id="home" style="position: relative; z-index: 2; margin-top: 0px;">
-        <div class="home-content">
-            <div>
-                <div class="text-two">       
-                    <div class="text-three">Hi, Nice to meet you</div>  <br/>
-                    <h4 class="span loader">
-                        <span class='m'>Web Developer & Business Analyst</span>
-                        <br class="br"/>
-                    </h4><br/> 
-                </div>
-                <div class="text-four">Specialized in Full-stack Development | Machine Learning</div>
-            </div>
-        </div>
-    </section>
-    <hr/>
-    <br/><br/>
-    <div class="w3-container w3-padding-large" style="position: relative; z-index: 2;">
-        <div id="about"style="margin-top: -100px; height: 170px;"></div>
-        <div id="About" style="margin-top: -100px; height: 100px;"></div>
-        <section class="skills-bounce">
-            <div class="content">
-                <h2>About</h2>
-                <h2>About</h2>
-            </div>
-        </section>
-        <div class="w3-col l5" style="display: flex; justify-content: center; opacity: 0.9;">
-            <img data-src="./assets/images/user/Me.jpg" class="avatar lazy" style="min-height: 300px; min-width: 300px; margin: 10px;"/>
-        </div>
-        <div class="w3-col l7 description">
-            <h3>Passionate Full Stack Developer with experience in building dynamic web applications and interactive user interfaces. Skilled in front-end and back-end development, with expertise in JavaScript, Python, and SQL. Strong foundation in software development principles and best practices. Enthusiastic about creating innovative, efficient, and user-friendly solutions to complex problems.</h3>
-        </div>
-    </div><br/><br/>
-    <!-- My Skill Section -->
-    <!-- <h1 id="myskills" class="subtitle"> My Skills & Services </h1> -->
-    <section class="skills" style="padding-top: 0px; position: relative; z-index: 2;">
-        <div id="skills" style="margin-top: -100px; height: 100px;"></div>
-        <section class="skills-bounce">
-            <div class="content">
-                <h2>Skills</h2>
-                <h2>Skills</h2>
-            </div>
-        </section>
-        <div class="content pre-loader">
-            <div class="boxes shape">
-                <div class="box circle">
-                    <div class="topic">Web Development</div>
-                    <div class="green">
-                        <div class="progress">
-                        <div class="inner">
-                            <div class="percent"><span>&nbsp;&nbsp;95</span>%</div>
-                            <div class="water"></div>
-                            <div class="glare"></div>
-                        </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="box circle">
-                    <div class="topic">UI/UX Design</div>
-                    <div class="green">
-                        <div class="progress">
-                            <div class="inner">
-                                <div class="percent"><span>&nbsp;&nbsp;90</span>%</div>
-                                <div class="water"></div>
-                                <div class="glare"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="box circle">
-                    <div class="topic">Database Management</div>
-                    <div class="green">
-                        <div class="progress">
-                            <div class="inner">
-                                <div class="percent"><span>&nbsp;&nbsp;85</span>%</div>
-                                <div class="water"></div>
-                                <div class="glare"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="boxes shape second">
-                <div class="box circle">
-                    <div class="topic">Front-end Development</div>
-                    <div class="orange">
-                        <div class="progress">
-                        <div class="inner">
-                            <div class="percent"><span>&nbsp;&nbsp;90</span>%</div>
-                            <div class="water"></div>
-                            <div class="glare"></div>
-                        </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="box circle">
-                    <div class="topic">Back-end Development</div>
-                    <div class="green">
-                        <div class="progress">
-                            <div class="inner">
-                                <div class="percent"><span>&nbsp;&nbsp;85</span>%</div>
-                                <div class="water"></div>
-                                <div class="glare"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="box circle">
-                    <div class="topic">Machine Learning</div>
-                    <div class="green">
-                        <div class="progress">
-                            <div class="inner">
-                                <div class="percent"><span>&nbsp;&nbsp;80</span>%</div>
-                                <div class="water"></div>
-                                <div class="glare"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- My Services Section -->
-    <div class="portfolio-container" style="position: relative; z-index: 2;">
-        <div id="services" style="margin-top: -100px; height: 100px;"></div>
-        <h2 class="services" data-text="SERVICES">SERVICES</h2>
-        <div class="portfolio">  
-    
-            <div class="portfolio-item">    
-                <div class="item-desc"> 
-                    <h2 class="animate one">
-                        <span>W</span><span>e</span><span>b</span><span>&nbsp;</span><span>D</span><span>e</span><span>v</span><span>e</span><span>l</span><span>o</span><span>p</span><span>m</span><span>e</span><span>n</span><span>t</span>
-                    </h2>
-                    <p>
-                        - HTML, CSS, JavaScript, Tailwind CSS<br/>
-                        - React.js, Next.js, Three.js<br/>
-                        - PostgreSQL, MySQL, MongoDB<br/>
-                        - Node.js, Express.js, FastAPI<br/>
-                        - Customer Onboarding System<br/>
-                    </p>
-                    <a onClick="showWork('website')" title="Website Development">View Work</a>
-                </div>
-                <div class="item-card">
-                    <div>
-                        <picture>
-                            <img class="lazy" data-src="./assets/images/web-development.jpg" alt="Web Development" 
-                                 style="max-width: 400px; max-height: 200px; width: 80vw; height: 40vw;">
-                        </picture>
-                        <div></div>
-                        <div></div>
-                    </div>
-                </div>
-            </div>
-    
-            <div class="portfolio-item">
-                <div class="item-desc">      
-                    <h2 class="animate two">
-                        <span>B</span><span>u</span><span>s</span><span>i</span><span>n</span><span>e</span><span>s</span><span>s</span><span>&nbsp;</span>
-                        <span>A</span><span>n</span><span>a</span><span>l</span><span>y</span><span>s</span><span>t</span>
-                    </h2>
-                    <p>
-                        - Data Interpretation & Forecasting<br/>
-                        - Operational Efficiency Optimization<br/>
-                        - Business Intelligence & Analytics<br/>
-                        - Process Automation & Reporting<br/>
-                    </p>
-                    <a onClick="showWork('business-analyst')" title="Business Analyst">View Work</a>
-                </div>
-                <div class="item-card">
-                    <div>
-                        <picture>
-                            <img class="lazy" data-src="./assets/images/business-analyst.jpg" alt="Business Analyst" 
-                                 style="max-width: 400px; max-height: 200px; width: 80vw; height: 40vw;">
-                        </picture>
-                        <div></div>
-                        <div></div>
-                    </div>
-                </div>
-            </div>  
-    
-        </div>
-    </div>
-    <br/>
+<div id="progress"></div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#">Tharun<span>.</span></a>
+<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+<a class="btn btn-primary" href="#contact">Start a project</a>
+</nav></div></header>
 
-    <!-- My Previous Works -->
-    <div class="container" style=" position: relative; z-index: 2; margin-top: 100px;">
-        <div id="myworks" style="margin-top: -100px; height: 100px;"></div>
-        <div class="waviy">
-            <span style="--i:1">P</span>
-            <span style="--i:2">r</span>
-            <span style="--i:3">e</span>
-            <span style="--i:4">v</span>
-            <span style="--i:5">i</span>
-            <span style="--i:6">o</span>
-            <span style="--i:7">u</span>
-            <span style="--i:8">s</span>
-            <span style="--i:9">&nbsp;</span>
-            <span style="--i:10">W</span>    
-            <span style="--i:11">o</span>       
-            <span style="--i:12">r</span>     
-            <span style="--i:13">k</span>     
-            <span style="--i:14">s</span>
-        </div>
-    </div>
-    <div class="filters filter-button-group" style="position: relative; z-index: 2;">
-        <ul>
-            <li class="active"><a href="javascript:void(0);" data-filter="*" id="all">All</a></li>
-            <li><a href="javascript:void(0);" data-filter="ml" id="ml">Machine Learning</a></li>
-            <li><a href="javascript:void(0);" data-filter="website" id="website">Web Development</a></li>
-        </ul>
-    </div>
-    
-    <div id="container" class="isotope" style="position: relative; z-index: 2; opacity: 0.9;">
-        <!-- Machine Learning Projects -->
-        <div class="grid-item" data-filter="ml">
-            <a class="popupimg" href="https://github.com/THARUN6367/Object-Count-Detector" target="_blank">
-                <img class="lazy" data-src="./assets/images/portfolio/ocd.webp">
-            </a>
-            <div class="_overlay">
-                <a href="https://github.com/THARUN6367/Object-Count-Detector" target="_blank" class="imageLink">Object Count Detector</a>
-            </div>
-        </div>
-    
-        <div class="grid-item" data-filter="ml">
-            <a class="popupimg" href="https://github.com/THARUN6367/Auto-Sense-of-vehichles" target="_blank">
-                <img class="lazy" data-src="./assets/images/portfolio/asv.webp">
-            </a>
-            <div class="_overlay">
-                <a href="https://github.com/THARUN6367/Auto-Sense-of-vehichles" target="_blank" class="imageLink">Auto Sense of Vehicle</a>
-            </div>
-        </div>
-    
-        <div class="grid-item" data-filter="ml">
-            <a class="popupimg" href="https://github.com/THARUN6367/ImageStitching" target="_blank">
-                <img class="lazy" data-src="./assets/images/portfolio/image-stitching.webp">
-            </a>
-            <div class="_overlay">
-                <a href="https://github.com/THARUN6367/ImageStitching" target="_blank" class="imageLink">Image Stitching</a>
-            </div>
-        </div>
-    
-        <!-- Web Development Projects -->
-        <div class="grid-item" data-filter="website">
-            <a class="popupimg" href="https://github.com/THARUN6367/Customer-Onboarding" target="_blank">
-                <img class="lazy" data-src="./assets/images/portfolio/customer-onboarding.webp">
-            </a>
-            <div class="_overlay">
-                <a href="https://github.com/THARUN6367/Customer-Onboarding" target="_blank" class="imageLink">Customer Onboarding System</a>
-            </div>
-        </div>
-    </div>
+<main class="wrap">
+<div class="hero">
+<div>
+<p class="eyebrow">Coimbatore, India · Working worldwide</p>
+<h1>I build websites &amp; ordering systems that <span class="hl">actually bring orders.</span></h1>
+<p class="sub">I'm Tharun Balakrishnan — co-founder of Cup Culture cafe and a full-stack developer. I build QR ordering, online payments, billing dashboards and AI automation for cafes and small businesses, without delivery-app commissions eating your margin.</p>
+<div class="cta"><a class="btn btn-primary" href="#work">See live work</a><a class="btn btn-ghost" href="#contact">Get a free sample homepage</a></div>
+<div class="stats">
+<div class="stat"><b>Live</b><span>cupculture.in ordering system</span></div>
+<div class="stat"><b>17</b><span>table QR codes in daily use</span></div>
+<div class="stat"><b>5–7 days</b><span>typical delivery</span></div>
+</div>
+</div>
+<div class="photo"><img src="./assets/images/user/Me.jpg" alt="Tharun Balakrishnan" loading="eager" decoding="async"></div>
+</div>
 
-	</div>
-    
-    <div class="isotope-pager" style="padding-top: 15px; text-align:center; position: relative; z-index: 3;"></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+<span>QR ORDERING <b>✦</b></span><span>WEBSITES <b>✦</b></span><span>AI AUTOMATION <b>✦</b></span><span>ONLINE PAYMENTS <b>✦</b></span><span>BILLING DASHBOARDS <b>✦</b></span><span>WHATSAPP ORDERING <b>✦</b></span>
+<span>QR ORDERING <b>✦</b></span><span>WEBSITES <b>✦</b></span><span>AI AUTOMATION <b>✦</b></span><span>ONLINE PAYMENTS <b>✦</b></span><span>BILLING DASHBOARDS <b>✦</b></span><span>WHATSAPP ORDERING <b>✦</b></span>
+</div></div>
 
-    <!-- Contact Section -->
-    <div class="w3-container w3-padding-large contact" style=" position: relative; z-index: 2;">
-        <div id="contact" style="margin-top: -100px; height: 100px;"></div>
-        <div id="container" style="display: flex;">
-            <span id="text1"></span>
-            <span id="text2"></span>
-        </div>
-        
-        <svg id="filters">
-            <defs>
-                <filter id="threshold">
-                    <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0
-                                            0 1 0 0 0
-                                            0 0 1 0 0
-                                            0 0 0 255 -140" />
-                </filter>
-            </defs>
-        </svg>
-        <div class="w3-row-padding w3-center w3-padding-24 w3-border w3-border-dark-grey" style="margin:0px; padding: 0px!important; margin-top: -50px;">
-            <div class="w3-col l4 ">
-                <p><i class="fa fa-envelope w3-xxlarge w3-text-light-grey"></i></p>
-                <p><a href="mailTo: tharun6367@gmail.com?Subject=I'd like to have a interview with you."  style=" color: white;">tharun6367@gmail.com</a></p>
-            </div>
-            <div class="w3-col l4">
-                <p><i class="fa fa-clock-o w3-xxlarge w3-text-light-grey"></i></p>
-                <p>Full Time Availability</p>
-            </div>
-            <div class="w3-col l4 ">
-                <p><i class="fa fa-telegram w3-xxlarge w3-text-light-grey"></i></p>
-                <p><a href="https://t.me/firy6367" target="_blank" title="Telegram" style=" color: white;"> Telegram : firy6367
-                 </a></p>
-            </div>
-            <div class="w3-col l4">
-                <p><i class="fa fa-whatsapp w3-xxlarge w3-text-light-grey"></i></p>
-                <p><a href="https://wa.me/7418306367" target="_blank" title="Whatsapp" style=" color: white;"> Whatsapp : 7418306367 </a></p>
-            </div>
-            <div class="w3-col l4  ">
-                <p><i class="fa fa-github w3-xxlarge w3-text-light-grey"></i></p>
-                <p><a href="https://github.com/tharun6367" style=" color: white;">Github : tharun6367</a>  </p>
-            </div>
-            <div class="w3-col l4">
-                <p>
-                    <i class="fa fa-download w3-xxlarge w3-text-light-grey" ></i>
-                </p>
-            <p><a href="./assets/resume/Tharun_Resume.pdf" download style=" color: white;">Download Resume</a></p>
-            </div>
-        </div>
-    </div>
+<section id="services" class="reveal">
+<h2>Services</h2>
+<p class="lead">Everything a cafe or small business needs to sell online — built, set up and supported by one person who runs a cafe himself.</p>
+<div class="grid">
+<div class="card"><div class="icon">▦</div><h3>QR Ordering Systems</h3><p>Table QR ordering, takeaway ordering and slot booking. Customers order and pay from their phone — no app, no commission.</p></div>
+<div class="card"><div class="icon">◈</div><h3>Business Websites</h3><p>Fast, mobile-first websites for cafes, restaurants, salons, gyms, clinics and shops, with menus, offers and stock control.</p></div>
+<div class="card"><div class="icon">✦</div><h3>AI Automation</h3><p>Automate replies, follow-ups, reports and repetitive admin work with practical AI workflows for small teams.</p></div>
+<div class="card"><div class="icon">▤</div><h3>Billing &amp; Admin Dashboards</h3><p>POS-style billing, KOT printing, team logins, new-order alerts and daily &amp; monthly reports in one dashboard.</p></div>
+<div class="card"><div class="icon">₹</div><h3>Online Payments</h3><p>Razorpay for India, Stripe and local gateways internationally — set up, tested and reconciled with your orders.</p></div>
+<div class="card"><div class="icon">◎</div><h3>Google &amp; WhatsApp Setup</h3><p>Google Business Profile so customers find you on Maps, plus WhatsApp menu and ordering flow for small shops.</p></div>
+</div>
+</section>
 
-    <!-- footer -->
-    <div class="footer" style=" position: relative; z-index: 2;">
-        <p class="contact-title"> &copy; Last Updated On March 04 2025 </p>
-    </div>
+<section id="work" class="reveal">
+<h2>Featured work</h2>
+<p class="lead">Not a mockup — a real cafe running on this system every day.</p>
+<div class="featured">
+<div class="body">
+<span class="tag">Live product</span>
+<h3 style="font-size:26px">Cup Culture — cupculture.in</h3>
+<ul>
+<li>Full menu website with offers and stock control</li>
+<li>Table QR ordering across 17 tables, payment before the order is placed</li>
+<li>Takeaway ordering with Razorpay online payment</li>
+<li>Admin dashboard: billing, KOT, reports, team logins, new-order alerts</li>
+</ul>
+<a class="btn btn-primary" href="https://cupculture.in" target="_blank" rel="noopener">Visit cupculture.in</a>
+</div>
+<div class="visual"><div class="mock">
+<div class="mock-bar"><i></i><i></i><i></i><em>cupculture.in</em></div>
+<div class="mock-body">
+<p class="t">Cup Culture</p><p class="s">Order from your table · Pay online</p>
+<div class="mock-row"><span>Table 4 · Dine-in</span><b>QR ✓</b></div>
+<div class="mock-row"><span>New order alert</span><b>Live</b></div>
+<div class="mock-row"><span>Payment received</span><b>₹ Paid</b></div>
+<div class="mock-btn">Pay &amp; Place Order</div>
+</div></div></div>
+</div>
+</section>
 
-    <!-- Button -->
-    <button class="scroll-btn" style="z-index: 10; outline: 0px !important;">
-        <span class="scroll-btn__sign">Scroll Down</span>
-        <span class="scroll-btn__arrow"></span>
-    </button>
-    <!-- /Button -->
-    <!-- Clouds and Starts -->
-    <div class="clouds" style="z-index: 1;"></div>
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+<p class="lead">Selected builds across web development, data and machine learning.</p>
+<div class="grid">
+<div class="card project"><img src="./assets/images/portfolio/customer-onboarding.webp" alt="Customer onboarding system" loading="lazy" decoding="async"><div class="body"><h3>Customer Onboarding System</h3><p>End-to-end onboarding flow with forms, validation and admin review.</p><a class="more" href="https://github.com/THARUN6367/Customer-Onboarding" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+<div class="card project"><img src="./assets/images/portfolio/asv.webp" alt="Auto sense of vehicles" loading="lazy" decoding="async"><div class="body"><h3>Auto Sense of Vehicles</h3><p>Computer-vision vehicle detection and sensing for road safety use cases.</p><a class="more" href="https://github.com/THARUN6367/Auto-Sense-of-vehichles" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+<div class="card project"><img src="./assets/images/portfolio/ocd.webp" alt="Object count detector" loading="lazy" decoding="async"><div class="body"><h3>Object Count Detector</h3><p>Real-time object detection and counting with a clean results view.</p><a class="more" href="https://github.com/THARUN6367/Object-Count-Detector" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+<div class="card project"><img src="./assets/images/portfolio/image-stitching.webp" alt="Image stitching" loading="lazy" decoding="async"><div class="body"><h3>Image Stitching</h3><p>Panorama creation by aligning and blending overlapping images.</p><a class="more" href="https://github.com/THARUN6367/ImageStitching" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+<div class="card"><div class="icon">↗</div><h3>IPO / Stock Analyzer</h3><p>Stock analysis with RSI, EMA, MACD and Bollinger Bands for spotting setups faster.</p></div>
+<div class="card"><div class="icon">❀</div><h3>AI/IoT Intelligent Farming</h3><p>Final-year project using sensors and AI to support smarter farming decisions.</p></div>
+</div>
+</section>
 
-    <!-- partial:index.partial.html -->
-<canvas id="canvas" style="position: fixed; top:0;"></canvas>
-<!-- partial -->
-    <!-- /Clouds and Starts -->
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/101/three.min.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.js'></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/2.2.2/isotope.pkgd.min.js'></script>    
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.0/gsap.min.js"></script>
-    <script src="./assets/js/hero.js"></script>
-    <script src="./assets/js/portfolio.js"></script>
-    <script src="./assets/js/scrollBtn.js"></script>
-    <script src="./assets/js/pokemon.js"></script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/dat-gui/0.7.5/dat.gui.min.js'></script><script type="module" src="./assets/js/shootingstar.js"></script>
+<section class="reveal">
+<h2>Skills</h2>
+<p class="lead">Full-stack development with a business analyst's eye for what actually moves revenue.</p>
+<div class="chips">
+<span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">Node.js</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Tailwind CSS</span><span class="chip">Razorpay / Stripe</span><span class="chip">AI Automation</span><span class="chip">Data Analysis</span><span class="chip">Business Analysis</span>
+</div>
+<p style="color:var(--muted);margin-top:26px">Experience: Co-Founder, Cup Culture · Business Analyst Intern, DJIT Trading · Full Stack Developer Intern, Accezz Minds · B.Tech IT, SNS College of Technology (2022–2026).</p>
+</section>
+
+<section class="reveal">
+<h2>How it works</h2>
+<p class="lead">From first message to live orders in about a week.</p>
+<div class="steps">
+<div class="step"><h3>Free sample</h3><p>I make a sample homepage with your name and menu. You see it before paying anything.</p></div>
+<div class="step"><h3>Build</h3><p>Menu, photos, payments and QR codes set up. You review on your own phone.</p></div>
+<div class="step"><h3>Go live</h3><p>Domain connected, staff shown the dashboard, first orders start coming in.</p></div>
+<div class="step"><h3>Support</h3><p>Menu, price and offer changes handled for you — message me, it's done.</p></div>
+</div>
+</section>
+
+<section id="pricing" class="reveal">
+<h2>Pricing</h2>
+<p class="lead">Fixed price agreed before we start. 50% advance, 50% on go-live. Domain and hosting at actuals.</p>
+<div class="grid">
+<div class="card"><h3>Basic Website</h3><p class="price">₹15,000</p><ul><li>Website + menu</li><li>Google profile link-up</li><li>Mobile-first design</li></ul></div>
+<div class="card pop"><span class="tag">Most popular</span><h3>Website + QR Ordering</h3><p class="price">₹20,000</p><ul><li>Everything in Basic</li><li>Table QR ordering</li><li>Online payment setup</li></ul></div>
+<div class="card"><h3>Complete System</h3><p class="price">₹25,000</p><ul><li>QR ordering + payments</li><li>Billing / admin dashboard</li><li>Reports + team logins</li></ul></div>
+</div>
+<p style="color:var(--muted);margin-top:20px">International projects from <b style="color:var(--text)">$499</b> with your local payment gateway. Optional support retainer ₹1,000–2,000/month.</p>
+</section>
+
+<section id="contact" class="reveal">
+<div class="contact">
+<h2>Want a free sample homepage?</h2>
+<p>I'll make a sample homepage with your cafe name and menu — no payment, no commitment. If you like it, we build the full system. If not, you keep the sample.</p>
+<div class="cta" style="justify-content:center">
+<a class="btn btn-primary" href="https://wa.me/7418306367?text=Hi%20Tharun%2C%20I%27d%20like%20a%20free%20sample%20homepage" target="_blank" rel="noopener">WhatsApp me</a>
+<a class="btn btn-ghost" href="mailto:tharun6367@gmail.com?subject=Free%20sample%20homepage">Email me</a>
+<a class="btn btn-ghost" href="./assets/resume/Tharun_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="wrap">
+<span>© 2026 Tharun Balakrishnan · Coimbatore, India</span>
+<span><a href="https://www.linkedin.com/in/tharun6367" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/tharun6367" target="_blank" rel="noopener">GitHub</a> · <a href="https://t.me/firy6367" target="_blank" rel="noopener">Telegram</a></span>
+</footer>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('.grid').forEach(function(g){Array.prototype.forEach.call(g.children,function(c,i){c.style.transitionDelay=(i%3)*80+'ms'})});
+var bar=document.getElementById('progress'),ticking=false;
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){var h=document.documentElement;bar.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';ticking=false})}},{passive:true});
+</script>
 </body>
 </html>
