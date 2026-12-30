@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tharun Balakrishnan — Websites, QR Ordering & AI Automation</title>
+<title>Tharun Balakrishnan — Developer, Trader & Co-Founder</title>
 <meta name="description" content="Tharun Balakrishnan builds websites, QR ordering systems, billing dashboards and AI automation for cafes and small businesses. Co-founder of Cup Culture, Coimbatore.">
 <link rel="icon" href="./assets/images/user/Me.jpg">
 <style>
@@ -120,91 +120,114 @@ h2::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--li
 @media(max-width:820px){.photo{outline-offset:3px}}
 @media(max-width:820px){.hero,.featured{grid-template-columns:1fr}.links{display:none}.hero{padding-top:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.card{transition:none}*{animation:none!important}}
+#bg{position:fixed;inset:0;z-index:-2;opacity:.55}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);z-index:-1;pointer-events:none;will-change:transform}
+.orb1{width:480px;height:480px;background:rgba(245,158,11,.20);top:-140px;right:-120px}
+.orb2{width:420px;height:420px;background:rgba(59,130,246,.16);top:45%;left:-180px}
+.orb3{width:380px;height:380px;background:rgba(168,85,247,.13);bottom:-160px;right:12%}
+.card{transform-style:preserve-3d;will-change:transform}
+@media(prefers-reduced-motion:reduce){#bg,.orb{display:none}}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(245,158,11,.14),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
+.typing{font-size:20px;font-weight:700;color:var(--gold,#f59e0b);min-height:28px;margin:14px 0 4px}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+section h2{position:relative;display:inline-block}
+section h2::after{content:"";position:absolute;left:0;bottom:-8px;height:3px;width:0;border-radius:3px;background:linear-gradient(90deg,#f59e0b,#fbbf24);transition:width 1s ease .2s}
+section.in h2::after{width:100%}
+.chips .chip{opacity:0;transform:translateY(14px) scale(.92)}
+section.in .chips .chip{animation:chipIn .5s ease forwards}
+@keyframes chipIn{to{opacity:1;transform:none}}
+section.in .grid .card{animation:cardIn .7s ease both}
+@keyframes cardIn{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.card .icon{transition:transform .35s ease}
+.card:hover .icon{transform:scale(1.25) rotate(-8deg)}
+.btn{position:relative;overflow:hidden}
 </style>
 </head>
 <body>
-<div id="progress"></div>
+<div id="progress"></div><canvas id="bg"></canvas><div id="glow"></div><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
 <header><div class="wrap"><nav>
 <a class="logo" href="#">Tharun<span>.</span></a>
-<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
-<a class="btn btn-primary" href="#contact">Start a project</a>
+<div class="links"><a href="#about">About</a><a href="#achievements">Achievements</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+<a class="btn btn-primary" href="#contact">Contact me</a>
 </nav></div></header>
-
 <main class="wrap">
 <div class="hero">
 <div>
-<p class="eyebrow">Coimbatore, India · Working worldwide</p>
-<h1>I build websites &amp; ordering systems that <span class="hl">actually bring orders.</span></h1>
-<p class="sub">I'm Tharun Balakrishnan — co-founder of Cup Culture cafe and a full-stack developer. I build QR ordering, online payments, billing dashboards and AI automation for cafes and small businesses, without delivery-app commissions eating your margin.</p>
-<div class="cta"><a class="btn btn-primary" href="#work">See live work</a><a class="btn btn-ghost" href="#contact">Get a free sample homepage</a></div>
+<p class="eyebrow">Coimbatore, India · Developer · Trader · Co-Founder</p>
+<h1>Tharun Balakrishnan — I build systems, trade gold, and <span class="hl">ship real products.</span></h1>
+<p class="typing">I am a <span id="role"></span><span class="cursor">|</span></p>
+<p class="sub">Full-stack developer and co-founder of Cup Culture cafe, where I built and run a live ordering &amp; billing platform. Outside the cafe, I'm a prop-firm gold (XAU/USD) intraday trader trading ICT concepts in London/New York sessions, and I create trading education content as Firy Trades.</p>
+<div class="cta"><a class="btn btn-primary" href="#achievements">My achievements</a><a class="btn btn-ghost" href="#projects">See my work</a></div>
 <div class="stats">
-<div class="stat"><b>Live</b><span>cupculture.in ordering system</span></div>
-<div class="stat"><b>17</b><span>table QR codes in daily use</span></div>
-<div class="stat"><b>5–7 days</b><span>typical delivery</span></div>
+<div class="stat"><b>$10K+</b><span>prop-firm payouts secured</span></div>
+<div class="stat"><b>Live</b><span>cupculture.in in daily use</span></div>
+<div class="stat"><b>8.22</b><span>B.Tech IT CGPA</span></div>
 </div>
 </div>
 <div class="photo"><img src="./assets/images/user/Me.jpg" alt="Tharun Balakrishnan" loading="eager" decoding="async"></div>
 </div>
-
 <div class="marquee" aria-hidden="true"><div class="marquee-track">
-<span>QR ORDERING <b>✦</b></span><span>WEBSITES <b>✦</b></span><span>AI AUTOMATION <b>✦</b></span><span>ONLINE PAYMENTS <b>✦</b></span><span>BILLING DASHBOARDS <b>✦</b></span><span>WHATSAPP ORDERING <b>✦</b></span>
-<span>QR ORDERING <b>✦</b></span><span>WEBSITES <b>✦</b></span><span>AI AUTOMATION <b>✦</b></span><span>ONLINE PAYMENTS <b>✦</b></span><span>BILLING DASHBOARDS <b>✦</b></span><span>WHATSAPP ORDERING <b>✦</b></span>
+<span>SOFTWARE DEVELOPMENT <b>✦</b></span><span>GOLD TRADING <b>✦</b></span><span>PROP FIRMS <b>✦</b></span><span>AI AUTOMATION <b>✦</b></span><span>DATA ANALYSIS <b>✦</b></span><span>CONTENT CREATION <b>✦</b></span>
+<span>SOFTWARE DEVELOPMENT <b>✦</b></span><span>GOLD TRADING <b>✦</b></span><span>PROP FIRMS <b>✦</b></span><span>AI AUTOMATION <b>✦</b></span><span>DATA ANALYSIS <b>✦</b></span><span>CONTENT CREATION <b>✦</b></span>
 </div></div>
 
-<section id="services" class="reveal">
-<h2>Services</h2>
-<p class="lead">Everything a cafe or small business needs to sell online — built, set up and supported by one person who runs a cafe himself.</p>
+<section id="about" class="reveal">
+<h2>About me</h2>
+<p class="lead">One person, three worlds — technology, trading and business. Each one makes the other two sharper.</p>
 <div class="grid">
-<div class="card"><div class="icon">▦</div><h3>QR Ordering Systems</h3><p>Table QR ordering, takeaway ordering and slot booking. Customers order and pay from their phone — no app, no commission.</p></div>
-<div class="card"><div class="icon">◈</div><h3>Business Websites</h3><p>Fast, mobile-first websites for cafes, restaurants, salons, gyms, clinics and shops, with menus, offers and stock control.</p></div>
-<div class="card"><div class="icon">✦</div><h3>AI Automation</h3><p>Automate replies, follow-ups, reports and repetitive admin work with practical AI workflows for small teams.</p></div>
-<div class="card"><div class="icon">▤</div><h3>Billing &amp; Admin Dashboards</h3><p>POS-style billing, KOT printing, team logins, new-order alerts and daily &amp; monthly reports in one dashboard.</p></div>
-<div class="card"><div class="icon">₹</div><h3>Online Payments</h3><p>Razorpay for India, Stripe and local gateways internationally — set up, tested and reconciled with your orders.</p></div>
-<div class="card"><div class="icon">◎</div><h3>Google &amp; WhatsApp Setup</h3><p>Google Business Profile so customers find you on Maps, plus WhatsApp menu and ordering flow for small shops.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Developer</h3><p>Full-stack developer (React, Next.js, Java, Python) who ships production systems — not just demos. Built cupculture.in end to end: ordering, payments, billing, admin and reports.</p></div>
+<div class="card"><div class="icon">📈</div><h3>Trader</h3><p>Gold intraday scalper using ICT, liquidity sweeps and CRT. I plan every session with PDH/PDL and STDV levels, backtest strategies in Python, and trade prop-firm accounts under strict drawdown rules.</p></div>
+<div class="card"><div class="icon">☕</div><h3>Co-Founder</h3><p>Co-founder of Cup Culture, a cafe in Villankurichi, Coimbatore. Running a real business taught me operations, customers and cash flow — lessons no classroom gives.</p></div>
 </div>
 </section>
 
-<section id="work" class="reveal">
-<h2>Featured work</h2>
-<p class="lead">Not a mockup — a real cafe running on this system every day.</p>
-<div class="featured">
-<div class="body">
-<span class="tag">Live product</span>
-<h3 style="font-size:26px">Cup Culture — cupculture.in</h3>
-<ul>
-<li>Full menu website with offers and stock control</li>
-<li>Table QR ordering across 17 tables, payment before the order is placed</li>
-<li>Takeaway ordering with Razorpay online payment</li>
-<li>Admin dashboard: billing, KOT, reports, team logins, new-order alerts</li>
-</ul>
-<a class="btn btn-primary" href="https://cupculture.in" target="_blank" rel="noopener">Visit cupculture.in</a>
+<section id="achievements" class="reveal">
+<h2>Achievements</h2>
+<p class="lead">Proof of work across trading and tech.</p>
+<h3 style="margin:8px 0 14px">📈 Trading</h3>
+<div class="grid">
+<div class="card"><div class="icon">🏆</div><h3>Prop-Firm Payouts Secured</h3><p>$10K+ in payouts secured across multiple prop firms in 2026 — FundedNext, FundingPips, Funded Trader Markets, Lucid and more.</p></div>
+<div class="card"><div class="icon">🎯</div><h3>Funded Trader</h3><p>Trading funded prop-firm capital in gold (XAU/USD) under strict drawdown and consistency rules, with disciplined 1–2% risk per trade. Rising Trader certificate holder.</p></div>
+<div class="card"><div class="icon">⚡</div><h3>Rule-Based Alert System</h3><p>Built a real-time gold alert system (sweep reversals + continuation) with Python backtesting and tracked TP/SL outcomes.</p></div>
+<div class="card"><div class="icon">🎬</div><h3>Firy Trades Creator</h3><p>Run @firytrades — daily trading-psychology and prop-firm education reels, plus a daily STDV levels brief for gold traders.</p></div>
 </div>
-<div class="visual"><div class="mock">
-<div class="mock-bar"><i></i><i></i><i></i><em>cupculture.in</em></div>
-<div class="mock-body">
-<p class="t">Cup Culture</p><p class="s">Order from your table · Pay online</p>
-<div class="mock-row"><span>Table 4 · Dine-in</span><b>QR ✓</b></div>
-<div class="mock-row"><span>New order alert</span><b>Live</b></div>
-<div class="mock-row"><span>Payment received</span><b>₹ Paid</b></div>
-<div class="mock-btn">Pay &amp; Place Order</div>
-</div></div></div>
+<h3 style="margin:30px 0 14px">💻 Tech</h3>
+<div class="grid">
+<div class="card"><div class="icon">🚀</div><h3>Live Production System</h3><p>Designed, built and operate cupculture.in — QR ordering across 17 tables, Razorpay payments, KOT printing, billing and reports used daily.</p></div>
+<div class="card"><div class="icon">📊</div><h3>Analyst Impact at DJIT</h3><p>As a Business Analyst intern, cut forecasting errors by 15% and reporting time by 67% with data workflows and dashboards.</p></div>
+<div class="card"><div class="icon">🤖</div><h3>ML Model — 92% Accuracy</h3><p>CNN image-classification model at 92% accuracy, false positives reduced 20% (Python, OpenCV, TensorFlow).</p></div>
+<div class="card"><div class="icon">🎓</div><h3>Certifications</h3><p>HackerRank Python Certification (2024) · IoT Certification, IIT Madras (2023) · B.Tech IT, CGPA 8.22.</p></div>
+</div>
+</section>
+
+<section id="experience" class="reveal">
+<h2>Experience</h2>
+<p class="lead">Where I've worked and what I actually did there.</p>
+<div class="grid">
+<div class="card"><h3>Co-Founder &amp; Developer — Cup Culture</h3><p>Villankurichi, Coimbatore. Built and run the cafe's full ordering &amp; billing platform; handle production, payments and operations end to end.</p></div>
+<div class="card"><h3>Prop-Firm Trader — Gold (XAU/USD)</h3><p>Intraday trading in London/New York sessions across prop-firm accounts; session planning, risk management, journaling and weekly review.</p></div>
+<div class="card"><h3>Business Analyst Intern — DJIT Trading</h3><p>Forecasting and reporting workflows for a trading company; dashboards and data interpretation for stakeholders.</p></div>
+<div class="card"><h3>Full Stack Developer Intern — Accezz Minds</h3><p>Web features across frontend and backend, working with APIs, databases and version control in a team workflow.</p></div>
 </div>
 </section>
 
 <section id="projects" class="reveal">
 <h2>Projects</h2>
-<p class="lead">Selected builds across web development, data and machine learning.</p>
+<p class="lead">Selected builds across web development, trading tools, data and machine learning.</p>
 <div class="grid">
-<div class="card project"><img src="./assets/images/portfolio/customer-onboarding.webp" alt="Customer onboarding system" loading="lazy" decoding="async"><div class="body"><h3>Customer Onboarding System</h3><p>End-to-end onboarding flow with forms, validation and admin review.</p><a class="more" href="https://github.com/THARUN6367/Customer-Onboarding" target="_blank" rel="noopener">View on GitHub →</a></div></div>
-<div class="card project"><img src="./assets/images/portfolio/asv.webp" alt="Auto sense of vehicles" loading="lazy" decoding="async"><div class="body"><h3>Auto Sense of Vehicles</h3><p>Computer-vision vehicle detection and sensing for road safety use cases.</p><a class="more" href="https://github.com/THARUN6367/Auto-Sense-of-vehichles" target="_blank" rel="noopener">View on GitHub →</a></div></div>
-<div class="card project"><img src="./assets/images/portfolio/ocd.webp" alt="Object count detector" loading="lazy" decoding="async"><div class="body"><h3>Object Count Detector</h3><p>Real-time object detection and counting with a clean results view.</p><a class="more" href="https://github.com/THARUN6367/Object-Count-Detector" target="_blank" rel="noopener">View on GitHub →</a></div></div>
-<div class="card project"><img src="./assets/images/portfolio/image-stitching.webp" alt="Image stitching" loading="lazy" decoding="async"><div class="body"><h3>Image Stitching</h3><p>Panorama creation by aligning and blending overlapping images.</p><a class="more" href="https://github.com/THARUN6367/ImageStitching" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+<div class="card"><div class="icon">☕</div><h3>Cup Culture Platform</h3><p>Live cafe ordering &amp; billing system — QR ordering, online payments, admin dashboard, KOT and reports. <a class="more" href="https://cupculture.in" target="_blank" rel="noopener">cupculture.in →</a></p></div>
 <div class="card"><div class="icon">↗</div><h3>IPO / Stock Analyzer</h3><p>Stock analysis with RSI, EMA, MACD and Bollinger Bands for spotting setups faster.</p></div>
+<div class="card"><div class="icon">📐</div><h3>Daily STDV Level Framework</h3><p>Previous-day range projections (±1/±2 SD) published as a clean daily gold market-levels brief.</p></div>
+<div class="card"><div class="icon">◆</div><h3>Customer Onboarding System</h3><p>End-to-end onboarding flow with forms, validation and admin review.</p><a class="more" href="https://github.com/THARUN6367/Customer-Onboarding" target="_blank" rel="noopener">View on GitHub →</a></div>
+<div class="card"><div class="icon">◆</div><h3>Auto Sense of Vehicles</h3><p>Computer-vision vehicle detection and sensing for road safety use cases.</p><a class="more" href="https://github.com/THARUN6367/Auto-Sense-of-vehichles" target="_blank" rel="noopener">View on GitHub →</a></div>
+<div class="card"><div class="icon">◆</div><h3>Object Count Detector</h3><p>Real-time object detection and counting with a clean results view.</p><a class="more" href="https://github.com/THARUN6367/Object-Count-Detector" target="_blank" rel="noopener">View on GitHub →</a></div>
 <div class="card"><div class="icon">❀</div><h3>AI/IoT Intelligent Farming</h3><p>Final-year project using sensors and AI to support smarter farming decisions.</p></div>
+<div class="card"><div class="icon">◆</div><h3>Image Stitching</h3><p>Panorama creation by aligning and blending overlapping images.</p><a class="more" href="https://github.com/THARUN6367/ImageStitching" target="_blank" rel="noopener">View on GitHub →</a></div>
 </div>
 </section>
 
-<section class="reveal">
+<div id="skills"><section class="reveal">
 <h2>Skills</h2>
 <p class="lead">Full-stack development with a business analyst's eye — and a prop-firm trader's discipline on risk.</p>
 <h3 style="margin:8px 0 14px">💻 Tech Skills</h3>
@@ -212,37 +235,19 @@ h2::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--li
 <h3 style="margin:30px 0 14px">📈 Trading Skills</h3>
 <div class="chips"><span class="chip">Gold (XAU/USD) Intraday Trading</span><span class="chip">ICT Concepts</span><span class="chip">Price Action</span><span class="chip">Liquidity Sweeps</span><span class="chip">CRT</span><span class="chip">PDH / PDL Levels</span><span class="chip">STDV Projections</span><span class="chip">Prop-Firm Trading</span><span class="chip">Risk & Drawdown Management</span><span class="chip">Position Sizing</span><span class="chip">Trade Journaling</span><span class="chip">Strategy Backtesting</span><span class="chip">TradingView</span><span class="chip">MetaTrader 5 (MT5)</span><span class="chip">Technical Analysis</span><span class="chip">Macro & News Filtering</span><span class="chip">Trading Psychology</span><span class="chip">Trading Content Creation</span></div>
 <p style="color:var(--muted);margin-top:26px">Experience: Co-Founder, Cup Culture · Prop-Firm Trader (gold intraday, London/New York sessions) · Business Analyst Intern, DJIT Trading · Full Stack Developer Intern, Accezz Minds · B.Tech IT, SNS College of Technology (2022–2026).</p>
-</section>
+</section></div>
 
 <section class="reveal">
-<h2>How it works</h2>
-<p class="lead">From first message to live orders in about a week.</p>
-<div class="steps">
-<div class="step"><h3>Free sample</h3><p>I make a sample homepage with your name and menu. You see it before paying anything.</p></div>
-<div class="step"><h3>Build</h3><p>Menu, photos, payments and QR codes set up. You review on your own phone.</p></div>
-<div class="step"><h3>Go live</h3><p>Domain connected, staff shown the dashboard, first orders start coming in.</p></div>
-<div class="step"><h3>Support</h3><p>Menu, price and offer changes handled for you — message me, it's done.</p></div>
-</div>
+<h2>Education</h2>
+<p class="lead">B.Tech, Information Technology — SNS College of Technology, Coimbatore (2022–2026) · CGPA 8.22. Languages: Tamil (native), English (professional).</p>
 </section>
-
-<section id="pricing" class="reveal">
-<h2>Pricing</h2>
-<p class="lead">Fixed price agreed before we start. 50% advance, 50% on go-live. Domain and hosting at actuals.</p>
-<div class="grid">
-<div class="card"><h3>Basic Website</h3><p class="price">₹15,000</p><ul><li>Website + menu</li><li>Google profile link-up</li><li>Mobile-first design</li></ul></div>
-<div class="card pop"><span class="tag">Most popular</span><h3>Website + QR Ordering</h3><p class="price">₹20,000</p><ul><li>Everything in Basic</li><li>Table QR ordering</li><li>Online payment setup</li></ul></div>
-<div class="card"><h3>Complete System</h3><p class="price">₹25,000</p><ul><li>QR ordering + payments</li><li>Billing / admin dashboard</li><li>Reports + team logins</li></ul></div>
-</div>
-<p style="color:var(--muted);margin-top:20px">International projects from <b style="color:var(--text)">$499</b> with your local payment gateway. Optional support retainer ₹1,000–2,000/month.</p>
-</section>
-
 <section id="contact" class="reveal">
 <div class="contact">
-<h2>Want a free sample homepage?</h2>
-<p>I'll make a sample homepage with your cafe name and menu — no payment, no commitment. If you like it, we build the full system. If not, you keep the sample.</p>
+<h2>Let's connect</h2>
+<p>Open to remote roles and collaborations in software development, trading and fintech. Based in Coimbatore, working worldwide.</p>
 <div class="cta" style="justify-content:center">
-<a class="btn btn-primary" href="https://wa.me/7418306367?text=Hi%20Tharun%2C%20I%27d%20like%20a%20free%20sample%20homepage" target="_blank" rel="noopener">WhatsApp me</a>
-<a class="btn btn-ghost" href="mailto:tharun6367@gmail.com?subject=Free%20sample%20homepage">Email me</a>
+<a class="btn btn-primary" href="https://wa.me/7418306367?text=Hi%20Tharun" target="_blank" rel="noopener">WhatsApp me</a>
+<a class="btn btn-ghost" href="mailto:tharun6367@gmail.com?subject=Hello%20Tharun">Email me</a>
 <a class="btn btn-ghost" href="./assets/resume/Tharun_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
 </div>
 </div>
@@ -260,6 +265,71 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 document.querySelectorAll('.grid').forEach(function(g){Array.prototype.forEach.call(g.children,function(c,i){c.style.transitionDelay=(i%3)*80+'ms'})});
 var bar=document.getElementById('progress'),ticking=false;
 addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){var h=document.documentElement;bar.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';ticking=false})}},{passive:true});
+</script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce)return;
+// particle network background
+var c=document.getElementById('bg'),x=c.getContext('2d'),W,H,pts=[],mouse={x:-999,y:-999};
+function resize(){W=c.width=innerWidth;H=c.height=innerHeight;
+var n=Math.min(90,Math.floor(W*H/18000));pts=[];
+for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.8+.6});}
+resize();addEventListener('resize',resize);
+addEventListener('pointermove',function(e){mouse.x=e.clientX;mouse.y=e.clientY;});
+function tick(){
+x.clearRect(0,0,W,H);
+for(var i=0;i<pts.length;i++){var p=pts[i];
+var dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.sqrt(dx*dx+dy*dy);
+if(d<130&&d>0){p.x+=dx/d*.7;p.y+=dy/d*.7;}
+p.x+=p.vx;p.y+=p.vy;
+if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle='rgba(245,180,80,.75)';x.fill();
+for(var j=i+1;j<pts.length;j++){var q=pts[j],ddx=p.x-q.x,ddy=p.y-q.y,dist=ddx*ddx+ddy*ddy;
+if(dist<13000){x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);
+x.strokeStyle='rgba(245,158,11,'+(0.16*(1-dist/13000))+')';x.lineWidth=1;x.stroke();}}}
+requestAnimationFrame(tick);}
+tick();
+// parallax orbs on scroll
+var o1=document.querySelector('.orb1'),o2=document.querySelector('.orb2'),o3=document.querySelector('.orb3');
+addEventListener('scroll',function(){var y=scrollY;
+o1.style.transform='translateY('+(y*.18)+'px)';
+o2.style.transform='translateY('+(-y*.12)+'px)';
+o3.style.transform='translateY('+(y*.08)+'px)';},{passive:true});
+// card tilt
+document.querySelectorAll('.card').forEach(function(card){
+card.addEventListener('pointermove',function(e){
+var r=card.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+card.style.transform='perspective(800px) rotateY('+(px*7)+'deg) rotateX('+(-py*7)+'deg) translateY(-4px)';});
+card.addEventListener('pointerleave',function(){card.style.transform='';});});
+})();
+</script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// stagger delays
+document.querySelectorAll('.chips').forEach(function(g){Array.prototype.forEach.call(g.children,function(ch,i){ch.style.animationDelay=(i*45)+'ms';});});
+document.querySelectorAll('.grid').forEach(function(g){Array.prototype.forEach.call(g.children,function(ch,i){ch.style.animationDelay=(i*90)+'ms';});});
+if(reduce){document.getElementById('role').textContent='Developer';return;}
+// typing roles
+var roles=['Developer 💻','Gold Trader 📈','Co-Founder ☕','AI Automation Builder ✦','Content Creator 🎬'],ri=0,ci=0,del=false,el=document.getElementById('role');
+function type(){var word=roles[ri];
+el.textContent=word.slice(0,ci);
+if(!del){ci++;if(ci>word.length){del=true;setTimeout(type,1400);return;}}
+else{ci--;if(ci===0){del=false;ri=(ri+1)%roles.length;}}
+setTimeout(type,del?38:78);}
+type();
+// cursor glow follow
+var glow=document.getElementById('glow'),gx=innerWidth/2,gy=innerHeight/3,tx=gx,ty=gy;
+addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;});
+(function follow(){gx+=(tx-gx)*.08;gy+=(ty-gy)*.08;glow.style.left=gx+'px';glow.style.top=gy+'px';requestAnimationFrame(follow);})();
+// animated counters in hero stats
+document.querySelectorAll('.stat b').forEach(function(b){
+var txt=b.textContent,m=txt.match(/^\$(\d+)K\+$/),m2=txt.match(/^(\d+\.\d+)$/);
+if(m){var end=+m[1],t0=null;function step(t){if(!t0)t0=t;var pr=Math.min(1,(t-t0)/1400);b.textContent='$'+Math.round(end*pr)+'K+';if(pr<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+else if(m2){var end2=parseFloat(m2[1]),t1=null;function step2(t){if(!t1)t1=t;var pr=Math.min(1,(t-t1)/1400);b.textContent=(end2*pr).toFixed(2);if(pr<1)requestAnimationFrame(step2);}requestAnimationFrame(step2);}
+});
+})();
 </script>
 </body>
 </html>
